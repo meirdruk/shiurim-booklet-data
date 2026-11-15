@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "pdfHash": "781dfb202f547c7d69e72f365a7a27a0692129eb0ee73d3a5092d2c00e9bc135",
-  "computedAt": "2026-11-08T10:56:15.295Z",
-  "totalPages": 240,
+  "pdfHash": "0a33356be786b42f27e84b685942c9139162ffa18ae4b39c22b9acf28be22441",
+  "computedAt": "2026-11-15T11:41:31.979Z",
+  "totalPages": 256,
   "sections": [
     {
       "id": 0,
@@ -41,7 +41,7 @@
       "id": 3,
       "title": "מאמרים",
       "startPage": 5,
-      "endPage": 26,
+      "endPage": 15,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -52,9 +52,9 @@
     },
     {
       "id": 4,
-      "title": "ד״ה ואלה תולדות, ה׳תשח״י",
+      "title": "ד״ה ויצא יעקב מבאר שבע, ה׳תשכ״ו",
       "startPage": 5,
-      "endPage": 26,
+      "endPage": 15,
       "level": 1,
       "parentId": 3,
       "parentTitle": "מאמרים",
@@ -64,8 +64,8 @@
     {
       "id": 5,
       "title": "התוועדויות",
-      "startPage": 27,
-      "endPage": 33,
+      "startPage": 16,
+      "endPage": 21,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -77,9 +77,9 @@
     },
     {
       "id": 6,
-      "title": "ראש חודש כסלו ושבת פרשת תולדות, ה׳תשמ״ט",
-      "startPage": 27,
-      "endPage": 33,
+      "title": "שבת פרשת ויצא, ה׳תשכ״ו",
+      "startPage": 16,
+      "endPage": 21,
       "level": 1,
       "parentId": 5,
       "parentTitle": "התוועדויות",
@@ -88,9 +88,9 @@
     },
     {
       "id": 7,
-      "title": "שבת פרשת תולדות, ה׳תש״נ",
-      "startPage": 34,
-      "endPage": 41,
+      "title": "שבת פרשת ויצא, ה׳תשנ״ב",
+      "startPage": 22,
+      "endPage": 35,
       "level": 1,
       "parentId": 5,
       "parentTitle": "התוועדויות",
@@ -100,8 +100,8 @@
     {
       "id": 8,
       "title": "לקוטי שיחות",
-      "startPage": 42,
-      "endPage": 46,
+      "startPage": 36,
+      "endPage": 41,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -113,9 +113,9 @@
     },
     {
       "id": 9,
-      "title": "תולדות, כרך כה, ג",
-      "startPage": 42,
-      "endPage": 46,
+      "title": "י׳ כסלו, כרך כה",
+      "startPage": 36,
+      "endPage": 41,
       "level": 1,
       "parentId": 8,
       "parentTitle": "לקוטי שיחות",
@@ -124,9 +124,9 @@
     },
     {
       "id": 10,
-      "title": "תולדות, כרך ל, א",
-      "startPage": 47,
-      "endPage": 51,
+      "title": "ויצא, כרך ל, א",
+      "startPage": 42,
+      "endPage": 48,
       "level": 1,
       "parentId": 8,
       "parentTitle": "לקוטי שיחות",
@@ -136,8 +136,8 @@
     {
       "id": 11,
       "title": "ילקוט לוי יצחק",
-      "startPage": 52,
-      "endPage": 53,
+      "startPage": 49,
+      "endPage": 50,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -147,8 +147,8 @@
     {
       "id": 12,
       "title": "נקודות משיחות קודש בעניני גאולה ומשיח",
-      "startPage": 54,
-      "endPage": 55,
+      "startPage": 51,
+      "endPage": 51,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -158,8 +158,8 @@
     {
       "id": 13,
       "title": "חומש יומי",
-      "startPage": 56,
-      "endPage": 61,
+      "startPage": 52,
+      "endPage": 55,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -177,8 +177,8 @@
     {
       "id": 14,
       "title": "יום ראשון",
-      "startPage": 56,
-      "endPage": 62,
+      "startPage": 52,
+      "endPage": 56,
       "level": 1,
       "parentId": 13,
       "parentTitle": "חומש יומי",
@@ -188,8 +188,8 @@
     {
       "id": 15,
       "title": "יום שני",
-      "startPage": 62,
-      "endPage": 64,
+      "startPage": 56,
+      "endPage": 59,
       "level": 1,
       "parentId": 13,
       "parentTitle": "חומש יומי",
@@ -199,8 +199,8 @@
     {
       "id": 16,
       "title": "יום שלישי",
-      "startPage": 64,
-      "endPage": 66,
+      "startPage": 60,
+      "endPage": 64,
       "level": 1,
       "parentId": 13,
       "parentTitle": "חומש יומי",
@@ -210,7 +210,7 @@
     {
       "id": 17,
       "title": "יום רביעי",
-      "startPage": 66,
+      "startPage": 64,
       "endPage": 67,
       "level": 1,
       "parentId": 13,
@@ -243,7 +243,7 @@
     {
       "id": 20,
       "title": "שבת קודש",
-      "startPage": 76,
+      "startPage": 77,
       "endPage": 78,
       "level": 1,
       "parentId": 13,
@@ -254,8 +254,8 @@
     {
       "id": 21,
       "title": "תניא יומי",
-      "startPage": 80,
-      "endPage": 81,
+      "startPage": 81,
+      "endPage": 82,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -273,8 +273,8 @@
     {
       "id": 22,
       "title": "יום ראשון",
-      "startPage": 80,
-      "endPage": 82,
+      "startPage": 81,
+      "endPage": 83,
       "level": 1,
       "parentId": 21,
       "parentTitle": "תניא יומי",
@@ -284,17 +284,6 @@
     {
       "id": 23,
       "title": "יום שני",
-      "startPage": 82,
-      "endPage": 83,
-      "level": 1,
-      "parentId": 21,
-      "parentTitle": "תניא יומי",
-      "childIds": [],
-      "collapsed": false
-    },
-    {
-      "id": 24,
-      "title": "יום שלישי",
       "startPage": 83,
       "endPage": 84,
       "level": 1,
@@ -304,8 +293,8 @@
       "collapsed": false
     },
     {
-      "id": 25,
-      "title": "יום רביעי",
+      "id": 24,
+      "title": "יום שלישי",
       "startPage": 84,
       "endPage": 86,
       "level": 1,
@@ -315,8 +304,8 @@
       "collapsed": false
     },
     {
-      "id": 26,
-      "title": "יום חמישי",
+      "id": 25,
+      "title": "יום רביעי",
       "startPage": 86,
       "endPage": 88,
       "level": 1,
@@ -326,8 +315,8 @@
       "collapsed": false
     },
     {
-      "id": 27,
-      "title": "יום שישי",
+      "id": 26,
+      "title": "יום חמישי",
       "startPage": 88,
       "endPage": 89,
       "level": 1,
@@ -337,10 +326,21 @@
       "collapsed": false
     },
     {
+      "id": 27,
+      "title": "יום שישי",
+      "startPage": 89,
+      "endPage": 92,
+      "level": 1,
+      "parentId": 21,
+      "parentTitle": "תניא יומי",
+      "childIds": [],
+      "collapsed": false
+    },
+    {
       "id": 28,
       "title": "שבת קודש",
-      "startPage": 90,
-      "endPage": 91,
+      "startPage": 92,
+      "endPage": 93,
       "level": 1,
       "parentId": 21,
       "parentTitle": "תניא יומי",
@@ -350,8 +350,8 @@
     {
       "id": 29,
       "title": "היום יום",
-      "startPage": 92,
-      "endPage": 92,
+      "startPage": 94,
+      "endPage": 94,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -361,15 +361,16 @@
         99,
         100,
         101,
-        102
+        102,
+        103
       ],
       "collapsed": false
     },
     {
       "id": 37,
       "title": "הלכה יומית לעיון ברמב״ם",
-      "startPage": 94,
-      "endPage": 97,
+      "startPage": 97,
+      "endPage": 100,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -379,8 +380,8 @@
     {
       "id": 38,
       "title": "רמב״ם - שלושה פרקים ליום",
-      "startPage": 98,
-      "endPage": 102,
+      "startPage": 101,
+      "endPage": 108,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -398,8 +399,8 @@
     {
       "id": 39,
       "title": "יום ראשון",
-      "startPage": 98,
-      "endPage": 102,
+      "startPage": 101,
+      "endPage": 108,
       "level": 1,
       "parentId": 38,
       "parentTitle": "רמב״ם - שלושה פרקים ליום",
@@ -409,8 +410,8 @@
     {
       "id": 40,
       "title": "יום שני",
-      "startPage": 103,
-      "endPage": 109,
+      "startPage": 109,
+      "endPage": 117,
       "level": 1,
       "parentId": 38,
       "parentTitle": "רמב״ם - שלושה פרקים ליום",
@@ -420,8 +421,8 @@
     {
       "id": 41,
       "title": "יום שלישי",
-      "startPage": 110,
-      "endPage": 115,
+      "startPage": 118,
+      "endPage": 125,
       "level": 1,
       "parentId": 38,
       "parentTitle": "רמב״ם - שלושה פרקים ליום",
@@ -431,8 +432,8 @@
     {
       "id": 42,
       "title": "יום רביעי",
-      "startPage": 116,
-      "endPage": 121,
+      "startPage": 126,
+      "endPage": 132,
       "level": 1,
       "parentId": 38,
       "parentTitle": "רמב״ם - שלושה פרקים ליום",
@@ -442,8 +443,8 @@
     {
       "id": 43,
       "title": "יום חמישי",
-      "startPage": 122,
-      "endPage": 127,
+      "startPage": 133,
+      "endPage": 142,
       "level": 1,
       "parentId": 38,
       "parentTitle": "רמב״ם - שלושה פרקים ליום",
@@ -453,8 +454,8 @@
     {
       "id": 44,
       "title": "יום שישי",
-      "startPage": 128,
-      "endPage": 132,
+      "startPage": 143,
+      "endPage": 149,
       "level": 1,
       "parentId": 38,
       "parentTitle": "רמב״ם - שלושה פרקים ליום",
@@ -464,8 +465,8 @@
     {
       "id": 45,
       "title": "שבת קודש",
-      "startPage": 133,
-      "endPage": 143,
+      "startPage": 150,
+      "endPage": 155,
       "level": 1,
       "parentId": 38,
       "parentTitle": "רמב״ם - שלושה פרקים ליום",
@@ -475,8 +476,8 @@
     {
       "id": 46,
       "title": "רמב״ם - פרק אחד ליום",
-      "startPage": 144,
-      "endPage": 145,
+      "startPage": 156,
+      "endPage": 157,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -494,8 +495,8 @@
     {
       "id": 47,
       "title": "יום ראשון",
-      "startPage": 144,
-      "endPage": 145,
+      "startPage": 156,
+      "endPage": 157,
       "level": 1,
       "parentId": 46,
       "parentTitle": "רמב״ם - פרק אחד ליום",
@@ -505,8 +506,8 @@
     {
       "id": 48,
       "title": "יום שני",
-      "startPage": 146,
-      "endPage": 149,
+      "startPage": 158,
+      "endPage": 160,
       "level": 1,
       "parentId": 46,
       "parentTitle": "רמב״ם - פרק אחד ליום",
@@ -516,8 +517,8 @@
     {
       "id": 49,
       "title": "יום שלישי",
-      "startPage": 150,
-      "endPage": 151,
+      "startPage": 161,
+      "endPage": 163,
       "level": 1,
       "parentId": 46,
       "parentTitle": "רמב״ם - פרק אחד ליום",
@@ -527,8 +528,8 @@
     {
       "id": 50,
       "title": "יום רביעי",
-      "startPage": 152,
-      "endPage": 154,
+      "startPage": 164,
+      "endPage": 165,
       "level": 1,
       "parentId": 46,
       "parentTitle": "רמב״ם - פרק אחד ליום",
@@ -538,8 +539,8 @@
     {
       "id": 51,
       "title": "יום חמישי",
-      "startPage": 155,
-      "endPage": 158,
+      "startPage": 166,
+      "endPage": 169,
       "level": 1,
       "parentId": 46,
       "parentTitle": "רמב״ם - פרק אחד ליום",
@@ -549,8 +550,8 @@
     {
       "id": 52,
       "title": "יום שישי",
-      "startPage": 159,
-      "endPage": 161,
+      "startPage": 170,
+      "endPage": 173,
       "level": 1,
       "parentId": 46,
       "parentTitle": "רמב״ם - פרק אחד ליום",
@@ -560,8 +561,8 @@
     {
       "id": 53,
       "title": "שבת קודש",
-      "startPage": 162,
-      "endPage": 165,
+      "startPage": 174,
+      "endPage": 178,
       "level": 1,
       "parentId": 46,
       "parentTitle": "רמב״ם - פרק אחד ליום",
@@ -571,8 +572,8 @@
     {
       "id": 54,
       "title": "רמב״ם - ספר המצוות",
-      "startPage": 166,
-      "endPage": 166,
+      "startPage": 179,
+      "endPage": 179,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -590,8 +591,8 @@
     {
       "id": 55,
       "title": "יום ראשון",
-      "startPage": 166,
-      "endPage": 166,
+      "startPage": 179,
+      "endPage": 179,
       "level": 1,
       "parentId": 54,
       "parentTitle": "רמב״ם - ספר המצוות",
@@ -601,8 +602,8 @@
     {
       "id": 56,
       "title": "יום שני",
-      "startPage": 166,
-      "endPage": 166,
+      "startPage": 179,
+      "endPage": 179,
       "level": 1,
       "parentId": 54,
       "parentTitle": "רמב״ם - ספר המצוות",
@@ -612,8 +613,8 @@
     {
       "id": 57,
       "title": "יום שלישי",
-      "startPage": 166,
-      "endPage": 166,
+      "startPage": 179,
+      "endPage": 179,
       "level": 1,
       "parentId": 54,
       "parentTitle": "רמב״ם - ספר המצוות",
@@ -623,8 +624,8 @@
     {
       "id": 58,
       "title": "יום רביעי",
-      "startPage": 166,
-      "endPage": 166,
+      "startPage": 180,
+      "endPage": 181,
       "level": 1,
       "parentId": 54,
       "parentTitle": "רמב״ם - ספר המצוות",
@@ -634,8 +635,8 @@
     {
       "id": 59,
       "title": "יום חמישי",
-      "startPage": 166,
-      "endPage": 166,
+      "startPage": 180,
+      "endPage": 181,
       "level": 1,
       "parentId": 54,
       "parentTitle": "רמב״ם - ספר המצוות",
@@ -645,8 +646,8 @@
     {
       "id": 60,
       "title": "יום שישי",
-      "startPage": 167,
-      "endPage": 167,
+      "startPage": 180,
+      "endPage": 181,
       "level": 1,
       "parentId": 54,
       "parentTitle": "רמב״ם - ספר המצוות",
@@ -656,8 +657,8 @@
     {
       "id": 61,
       "title": "שבת קודש",
-      "startPage": 167,
-      "endPage": 167,
+      "startPage": 180,
+      "endPage": 181,
       "level": 1,
       "parentId": 54,
       "parentTitle": "רמב״ם - ספר המצוות",
@@ -667,8 +668,8 @@
     {
       "id": 62,
       "title": "נביאים וכתובים",
-      "startPage": 168,
-      "endPage": 169,
+      "startPage": 182,
+      "endPage": 183,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -678,8 +679,8 @@
     {
       "id": 63,
       "title": "משניות",
-      "startPage": 170,
-      "endPage": 171,
+      "startPage": 184,
+      "endPage": 184,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -697,8 +698,8 @@
     {
       "id": 64,
       "title": "יום ראשון",
-      "startPage": 170,
-      "endPage": 171,
+      "startPage": 184,
+      "endPage": 184,
       "level": 1,
       "parentId": 63,
       "parentTitle": "משניות",
@@ -708,8 +709,8 @@
     {
       "id": 65,
       "title": "יום שני",
-      "startPage": 172,
-      "endPage": 173,
+      "startPage": 185,
+      "endPage": 185,
       "level": 1,
       "parentId": 63,
       "parentTitle": "משניות",
@@ -719,8 +720,8 @@
     {
       "id": 66,
       "title": "יום שלישי",
-      "startPage": 172,
-      "endPage": 173,
+      "startPage": 186,
+      "endPage": 187,
       "level": 1,
       "parentId": 63,
       "parentTitle": "משניות",
@@ -730,8 +731,8 @@
     {
       "id": 67,
       "title": "יום רביעי",
-      "startPage": 174,
-      "endPage": 175,
+      "startPage": 188,
+      "endPage": 189,
       "level": 1,
       "parentId": 63,
       "parentTitle": "משניות",
@@ -741,8 +742,8 @@
     {
       "id": 68,
       "title": "יום חמישי",
-      "startPage": 174,
-      "endPage": 175,
+      "startPage": 190,
+      "endPage": 190,
       "level": 1,
       "parentId": 63,
       "parentTitle": "משניות",
@@ -752,8 +753,8 @@
     {
       "id": 69,
       "title": "יום שישי",
-      "startPage": 176,
-      "endPage": 176,
+      "startPage": 191,
+      "endPage": 192,
       "level": 1,
       "parentId": 63,
       "parentTitle": "משניות",
@@ -763,8 +764,8 @@
     {
       "id": 70,
       "title": "שבת קודש",
-      "startPage": 177,
-      "endPage": 179,
+      "startPage": 193,
+      "endPage": 193,
       "level": 1,
       "parentId": 63,
       "parentTitle": "משניות",
@@ -774,8 +775,8 @@
     {
       "id": 71,
       "title": "עין יעקב - מסכת שבת",
-      "startPage": 180,
-      "endPage": 181,
+      "startPage": 194,
+      "endPage": 195,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -784,9 +785,9 @@
     },
     {
       "id": 72,
-      "title": "גמרא - מסכת בכורות",
-      "startPage": 182,
-      "endPage": 185,
+      "title": "גמרא - מסכת בכורות וערכין",
+      "startPage": 196,
+      "endPage": 199,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -804,85 +805,85 @@
     {
       "id": 73,
       "title": "יום ראשון",
-      "startPage": 182,
-      "endPage": 185,
+      "startPage": 196,
+      "endPage": 199,
       "level": 1,
       "parentId": 72,
-      "parentTitle": "גמרא - מסכת בכורות",
+      "parentTitle": "גמרא - מסכת בכורות וערכין",
       "childIds": [],
       "collapsed": false
     },
     {
       "id": 74,
       "title": "יום שני",
-      "startPage": 186,
-      "endPage": 189,
+      "startPage": 200,
+      "endPage": 203,
       "level": 1,
       "parentId": 72,
-      "parentTitle": "גמרא - מסכת בכורות",
+      "parentTitle": "גמרא - מסכת בכורות וערכין",
       "childIds": [],
       "collapsed": false
     },
     {
       "id": 75,
       "title": "יום שלישי",
-      "startPage": 190,
-      "endPage": 193,
+      "startPage": 204,
+      "endPage": 207,
       "level": 1,
       "parentId": 72,
-      "parentTitle": "גמרא - מסכת בכורות",
+      "parentTitle": "גמרא - מסכת בכורות וערכין",
       "childIds": [],
       "collapsed": false
     },
     {
       "id": 76,
       "title": "יום רביעי",
-      "startPage": 194,
-      "endPage": 197,
+      "startPage": 208,
+      "endPage": 211,
       "level": 1,
       "parentId": 72,
-      "parentTitle": "גמרא - מסכת בכורות",
+      "parentTitle": "גמרא - מסכת בכורות וערכין",
       "childIds": [],
       "collapsed": false
     },
     {
       "id": 77,
       "title": "יום חמישי",
-      "startPage": 198,
-      "endPage": 201,
+      "startPage": 212,
+      "endPage": 215,
       "level": 1,
       "parentId": 72,
-      "parentTitle": "גמרא - מסכת בכורות",
+      "parentTitle": "גמרא - מסכת בכורות וערכין",
       "childIds": [],
       "collapsed": false
     },
     {
       "id": 78,
       "title": "יום שישי",
-      "startPage": 202,
-      "endPage": 205,
+      "startPage": 216,
+      "endPage": 219,
       "level": 1,
       "parentId": 72,
-      "parentTitle": "גמרא - מסכת בכורות",
+      "parentTitle": "גמרא - מסכת בכורות וערכין",
       "childIds": [],
       "collapsed": false
     },
     {
       "id": 79,
       "title": "שבת קודש",
-      "startPage": 206,
-      "endPage": 211,
+      "startPage": 220,
+      "endPage": 225,
       "level": 1,
       "parentId": 72,
-      "parentTitle": "גמרא - מסכת בכורות",
+      "parentTitle": "גמרא - מסכת בכורות וערכין",
       "childIds": [],
       "collapsed": false
     },
     {
       "id": 80,
       "title": "מתורת רבותינו נשיאי חב״ד",
-      "startPage": 212,
-      "endPage": 214,
+      "startPage": 226,
+      "endPage": 226,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -904,8 +905,8 @@
     {
       "id": 81,
       "title": "שולחן ערוך עם הערות וציונים",
-      "startPage": 212,
-      "endPage": 214,
+      "startPage": 226,
+      "endPage": 226,
       "level": 1,
       "parentId": 80,
       "parentTitle": "מתורת רבותינו נשיאי חב״ד",
@@ -915,8 +916,8 @@
     {
       "id": 82,
       "title": "שולחן ערוך לפי לוח ׳רב יומי׳",
-      "startPage": 212,
-      "endPage": 214,
+      "startPage": 227,
+      "endPage": 229,
       "level": 1,
       "parentId": 80,
       "parentTitle": "מתורת רבותינו נשיאי חב״ד",
@@ -926,8 +927,8 @@
     {
       "id": 83,
       "title": "תורה אור",
-      "startPage": 215,
-      "endPage": 216,
+      "startPage": 230,
+      "endPage": 232,
       "level": 1,
       "parentId": 80,
       "parentTitle": "מתורת רבותינו נשיאי חב״ד",
@@ -937,8 +938,8 @@
     {
       "id": 84,
       "title": "תורת חיים",
-      "startPage": 217,
-      "endPage": 218,
+      "startPage": 233,
+      "endPage": 233,
       "level": 1,
       "parentId": 80,
       "parentTitle": "מתורת רבותינו נשיאי חב״ד",
@@ -948,8 +949,8 @@
     {
       "id": 85,
       "title": "דרך מצוותיך",
-      "startPage": 219,
-      "endPage": 219,
+      "startPage": 234,
+      "endPage": 235,
       "level": 1,
       "parentId": 80,
       "parentTitle": "מתורת רבותינו נשיאי חב״ד",
@@ -959,8 +960,8 @@
     {
       "id": 86,
       "title": "תורת שמואל תרל״ג",
-      "startPage": 220,
-      "endPage": 220,
+      "startPage": 236,
+      "endPage": 237,
       "level": 1,
       "parentId": 80,
       "parentTitle": "מתורת רבותינו נשיאי חב״ד",
@@ -970,8 +971,8 @@
     {
       "id": 87,
       "title": "המשך תער״ב",
-      "startPage": 221,
-      "endPage": 222,
+      "startPage": 238,
+      "endPage": 238,
       "level": 1,
       "parentId": 80,
       "parentTitle": "מתורת רבותינו נשיאי חב״ד",
@@ -981,8 +982,8 @@
     {
       "id": 88,
       "title": "ספר המאמרים תרפ״ט",
-      "startPage": 223,
-      "endPage": 223,
+      "startPage": 238,
+      "endPage": 238,
       "level": 1,
       "parentId": 80,
       "parentTitle": "מתורת רבותינו נשיאי חב״ד",
@@ -992,8 +993,8 @@
     {
       "id": 89,
       "title": "לקוטי דיבורים",
-      "startPage": 224,
-      "endPage": 224,
+      "startPage": 239,
+      "endPage": 239,
       "level": 1,
       "parentId": 80,
       "parentTitle": "מתורת רבותינו נשיאי חב״ד",
@@ -1003,8 +1004,8 @@
     {
       "id": 90,
       "title": "ספר הזכרונות",
-      "startPage": 225,
-      "endPage": 226,
+      "startPage": 240,
+      "endPage": 241,
       "level": 1,
       "parentId": 80,
       "parentTitle": "מתורת רבותינו נשיאי חב״ד",
@@ -1014,8 +1015,8 @@
     {
       "id": 91,
       "title": "אגרות קודש",
-      "startPage": 227,
-      "endPage": 227,
+      "startPage": 242,
+      "endPage": 242,
       "level": 1,
       "parentId": 80,
       "parentTitle": "מתורת רבותינו נשיאי חב״ד",
@@ -1025,8 +1026,8 @@
     {
       "id": 92,
       "title": "נקודה מעובדת משיחת קודש",
-      "startPage": 228,
-      "endPage": 228,
+      "startPage": 243,
+      "endPage": 243,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -1036,8 +1037,8 @@
     {
       "id": 93,
       "title": "חומש לקריאה בציבור",
-      "startPage": 229,
-      "endPage": 237,
+      "startPage": 244,
+      "endPage": 253,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -1047,8 +1048,8 @@
     {
       "id": 94,
       "title": "לוח זמנים",
-      "startPage": 238,
-      "endPage": 238,
+      "startPage": 254,
+      "endPage": 254,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -1058,8 +1059,8 @@
     {
       "id": 95,
       "title": "סדר הדלקת נרות לשבת קודש",
-      "startPage": 239,
-      "endPage": 239,
+      "startPage": 255,
+      "endPage": 255,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -1069,8 +1070,8 @@
     {
       "id": 96,
       "title": "תפילת הדרך",
-      "startPage": 240,
-      "endPage": 240,
+      "startPage": 256,
+      "endPage": 256,
       "level": 0,
       "parentId": null,
       "parentTitle": null,
@@ -1080,8 +1081,8 @@
     {
       "id": 97,
       "title": "יום ראשון",
-      "startPage": 92,
-      "endPage": 92,
+      "startPage": 94,
+      "endPage": 94,
       "level": 1,
       "parentId": 29,
       "parentTitle": "היום יום",
@@ -1090,9 +1091,9 @@
     },
     {
       "id": 98,
-      "title": "יום שלישי",
-      "startPage": 92,
-      "endPage": 92,
+      "title": "יום שני",
+      "startPage": 94,
+      "endPage": 94,
       "level": 1,
       "parentId": 29,
       "parentTitle": "היום יום",
@@ -1101,9 +1102,9 @@
     },
     {
       "id": 99,
-      "title": "יום רביעי",
-      "startPage": 92,
-      "endPage": 92,
+      "title": "יום שלישי",
+      "startPage": 94,
+      "endPage": 94,
       "level": 1,
       "parentId": 29,
       "parentTitle": "היום יום",
@@ -1112,9 +1113,9 @@
     },
     {
       "id": 100,
-      "title": "יום חמישי",
-      "startPage": 93,
-      "endPage": 93,
+      "title": "יום רביעי",
+      "startPage": 95,
+      "endPage": 95,
       "level": 1,
       "parentId": 29,
       "parentTitle": "היום יום",
@@ -1123,9 +1124,9 @@
     },
     {
       "id": 101,
-      "title": "יום שישי",
-      "startPage": 93,
-      "endPage": 93,
+      "title": "יום חמישי",
+      "startPage": 95,
+      "endPage": 95,
       "level": 1,
       "parentId": 29,
       "parentTitle": "היום יום",
@@ -1134,9 +1135,20 @@
     },
     {
       "id": 102,
+      "title": "יום שישי",
+      "startPage": 95,
+      "endPage": 95,
+      "level": 1,
+      "parentId": 29,
+      "parentTitle": "היום יום",
+      "childIds": [],
+      "collapsed": false
+    },
+    {
+      "id": 103,
       "title": "שבת קודש",
-      "startPage": 93,
-      "endPage": 93,
+      "startPage": 96,
+      "endPage": 96,
       "level": 1,
       "parentId": 29,
       "parentTitle": "היום יום",
@@ -1146,22 +1158,25 @@
   ],
   "hayomYomPageMap": {
     "יום ראשון": [
-      92
+      94
+    ],
+    "יום שני": [
+      94
     ],
     "יום שלישי": [
-      92
+      94
     ],
     "יום רביעי": [
-      92
+      95
     ],
     "יום חמישי": [
-      93
+      95
     ],
     "יום שישי": [
-      93
+      95
     ],
     "שבת קודש": [
-      93
+      96
     ]
   }
 }
