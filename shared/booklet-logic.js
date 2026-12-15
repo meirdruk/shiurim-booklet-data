@@ -1,13 +1,5 @@
 /* ══════════════════════════════════════════════════════════
    booklet-logic.js
-
-   Shared PDF-analysis logic, used by both the browser tool and the
-   scheduled compute script so the two can't diverge.
-
-   Requires a global `pdfjsLib` (used for pdfjsLib.OPS). In the browser
-   that's the existing <script> tag; in Node, set it before importing.
-
-   `S` is the state object: { pdfJsDoc, totalPages, sections, hayomYomPageMap }
 ══════════════════════════════════════════════════════════ */
 
 /* ══════════════════════════════════════════════════════════
@@ -149,16 +141,30 @@ export async function calculateEndPages(S) {
   }
 }
 
+// Fold punctuation variants onto one spelling before matching titles.
+// Editions differ week to week: some write רמב"ם with an ASCII quote,
+// others with a gershayim (״). Without this, the title simply doesn't
+// match and the section silently falls back to the default end page.
+export function normalizePunct(s) {
+  return (s || '')
+    .normalize('NFC')
+    .replace(/[״“”″]/g, '"')   // gershayim, curly/prime doubles
+    .replace(/[׳‘’′]/g, "'")   // geresh, curly/prime singles
+    .replace(/[‐-―]/g, '-')              // dash variants
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 export function isShabbosChumash(sec) {
-  const t = sec.title;
-  const p = sec.parentTitle || '';
+  const t = normalizePunct(sec.title);
+  const p = normalizePunct(sec.parentTitle);
   return (t === 'שבת קודש' || t === 'שבת') &&
          (p.includes('חומש') || p === 'חומש יומי');
 }
 
 export function isKnownDaySection(sec) {
-  const p = sec.parentTitle || '';
-  return KNOWN_DAY_PARENTS.some(name => p.includes(name));
+  const p = normalizePunct(sec.parentTitle);
+  return KNOWN_DAY_PARENTS.some(name => p.includes(normalizePunct(name)));
 }
 
 // Extract page text two ways: joined with space AND joined without.
