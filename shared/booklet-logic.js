@@ -1,5 +1,13 @@
 /* ══════════════════════════════════════════════════════════
    booklet-logic.js
+
+   Shared PDF-analysis logic, used by both the browser tool and the
+   scheduled compute script so the two can't diverge.
+
+   Requires a global `pdfjsLib` (used for pdfjsLib.OPS). In the browser
+   that's the existing <script> tag; in Node, set it before importing.
+
+   `S` is the state object: { pdfJsDoc, totalPages, sections, hayomYomPageMap }
 ══════════════════════════════════════════════════════════ */
 
 /* ══════════════════════════════════════════════════════════
@@ -514,15 +522,36 @@ export function gbBoxText(rect, textBoxes, pad = GB_PAD) {
     .trim();
 }
 
-// Check if a string contains a Hebrew day-name and return which one
-export function matchDayNameInText(text) {
-  const n = text.trim().normalize('NFC');
-  // Prefer longer matches first (שבת קודש before שבת)
-  const sorted = [...DAY_NAMES_HE].sort((a,b) => b.length - a.length);
-  for (const d of sorted) {
-    if (n === d.normalize('NFC') || n.includes(d.normalize('NFC'))) return d;
+// All day-names in a string, in text order. A box can label two days
+// at once (e.g. "יום שני יום שלישי" when two dates share one entry).
+// Longest names consume their span first so "שבת" isn't re-found
+// inside "שבת קודש".
+export function matchDayNamesInText(text) {
+  let n = text.trim().normalize('NFC');
+  const found = [];
+  for (const d of [...DAY_NAMES_HE].sort((a,b) => b.length - a.length)) {
+    const dn = d.normalize('NFC');
+    let i;
+    while ((i = n.indexOf(dn)) !== -1) {
+      found.push({ d, i });
+      n = n.slice(0, i) + ' '.repeat(dn.length) + n.slice(i + dn.length);
+    }
   }
-  return null;
+  return [...new Set(found.sort((a,b) => a.i - b.i).map(f => f.d))];
+}
+
+// Last page of the whole היום יום block: the page before the next
+// section at the SAME OR HIGHER level. The parent's own endPage is
+// useless here (it stops at its first child), so skip children.
+function hayomYomEndPage(S, hayomYom) {
+  const candidates = S.sections
+    .filter(s =>
+      s.startPage !== null &&
+      s.startPage > hayomYom.startPage &&
+      s.level <= hayomYom.level   // same level or shallower = sibling/uncle
+    )
+    .sort((a, b) => a.startPage - b.startPage);
+  return candidates.length ? candidates[0].startPage - 1 : S.totalPages;
 }
 
 /* ══════════════════════════════════════════════════════════
@@ -535,24 +564,12 @@ export async function buildHayomYomPageMap(S) {
   if (!hayomYom || !hayomYom.startPage) return;
 
   const rangeStart = hayomYom.startPage;
-
-  // ── True end: next section at the SAME OR HIGHER level ──────────────
-  // The parent's own endPage is useless here (it stops at its first
-  // child), so skip children and find the next sibling/uncle instead.
-  const trueEnd = (() => {
-    const candidates = S.sections
-      .filter(s =>
-        s.startPage !== null &&
-        s.startPage > hayomYom.startPage &&
-        s.level <= hayomYom.level   // same level or shallower = sibling/uncle
-      )
-      .sort((a, b) => a.startPage - b.startPage);
-    return candidates.length ? candidates[0].startPage - 1 : S.totalPages;
-  })();
+  const trueEnd = hayomYomEndPage(S, hayomYom);
 
   console.log(`[היום יום scan] pages ${rangeStart}–${trueEnd}`);
 
-  let prevDay = null;
+  let prevDays = [];
+  const add = (day, p) => (S.hayomYomPageMap[day] ??= new Set()).add(p);
 
   for (let pageNum = rangeStart; pageNum <= trueEnd; pageNum++) {
     const page      = await S.pdfJsDoc.getPage(pageNum);
@@ -560,11 +577,8 @@ export async function buildHayomYomPageMap(S) {
     const grayRects = allRects.filter(gbLooksGray);
 
     if (!grayRects.length) {
-      // No gray boxes at all — previous day continues
-      if (prevDay) {
-        if (!S.hayomYomPageMap[prevDay]) S.hayomYomPageMap[prevDay] = new Set();
-        S.hayomYomPageMap[prevDay].add(pageNum);
-      }
+      // No gray boxes at all — previous day(s) continue
+      for (const d of prevDays) add(d, pageNum);
       continue;
     }
 
@@ -575,19 +589,14 @@ export async function buildHayomYomPageMap(S) {
 
     // ── Rule: first box empty → continuation of prevDay ──
     const firstText = gbBoxText(sorted[0], textBoxes);
-    if (!firstText && prevDay) {
-      if (!S.hayomYomPageMap[prevDay]) S.hayomYomPageMap[prevDay] = new Set();
-      S.hayomYomPageMap[prevDay].add(pageNum);
-    }
+    if (!firstText) for (const d of prevDays) add(d, pageNum);
 
     // ── Find every day-labeled box on this page ──────────
     for (const rect of sorted) {
-      const text    = gbBoxText(rect, textBoxes);
-      const dayName = matchDayNameInText(text);
-      if (dayName) {
-        if (!S.hayomYomPageMap[dayName]) S.hayomYomPageMap[dayName] = new Set();
-        S.hayomYomPageMap[dayName].add(pageNum);
-        prevDay = dayName;
+      const days = matchDayNamesInText(gbBoxText(rect, textBoxes));
+      if (days.length) {
+        for (const d of days) add(d, pageNum);
+        prevDays = days;
       }
     }
   }
@@ -600,16 +609,27 @@ export async function buildHayomYomPageMap(S) {
 /* ══════════════════════════════════════════════════════════
    Synthesize per-day child sections under היום יום
 
-   The PDF's bookmarks never split היום יום by day — that only comes
-   from the gray-box page scan. This turns that scan into real child
-   sections so both tabs can select a single day through the same
-   mechanism as any other section. Any existing children are replaced.
+   Turns the gray-box scan into real child sections so both tabs can
+   select a single day through the same mechanism as any other section.
+   Any existing children are replaced.
+
+   Some editions also bookmark each day; many only bookmark the section
+   as a whole. When per-day bookmarks exist, they fill in any day the
+   scan missed: from that day's bookmarked page through the page where
+   the next bookmarked day starts (or the end of the block).
 
    Runs after calculateEndPages() and buildHayomYomPageMap().
 ══════════════════════════════════════════════════════════ */
 export function synthesizeHayomYomChildren(S) {
   const hayomYom = S.sections.find(s => s.title === 'היום יום' || s.title.includes('היום יום'));
   if (!hayomYom || !hayomYom.startPage) return;
+
+  // Read per-day bookmarks before the old children are removed.
+  const bookmarkDays = S.sections
+    .filter(s => s.parentId === hayomYom.id && s.startPage !== null)
+    .map(s => ({ day: matchDayNamesInText(s.title)[0], startPage: s.startPage, id: s.id }))
+    .filter(b => b.day)
+    .sort((a, b) => a.startPage - b.startPage || a.id - b.id);
 
   const oldChildIds = new Set(hayomYom.childIds);
   S.sections = S.sections.filter(s => !oldChildIds.has(s.id));
@@ -622,8 +642,28 @@ export function synthesizeHayomYomChildren(S) {
       const sorted = [...pages].sort((a, b) => a - b);
       return { title, startPage: sorted[0], endPage: sorted[sorted.length - 1] };
     })
-    .filter(e => e.startPage !== undefined)
-    .sort((a, b) => a.startPage - b.startPage); // page order
+    .filter(e => e.startPage !== undefined);
+
+  // "שבת" and "שבת קודש" are the same day for coverage purposes.
+  const dayKey = d => d.startsWith('שבת') ? 'שבת' : d;
+  const covered = new Set(dayEntries.map(e => dayKey(e.title)));
+  const blockEnd = hayomYomEndPage(S, hayomYom);
+
+  bookmarkDays.forEach((b, i) => {
+    if (covered.has(dayKey(b.day))) return;
+    const next = bookmarkDays[i + 1];
+    const endPage = Math.max(b.startPage, next ? next.startPage : blockEnd);
+    console.log(
+      `[synthesizeHayomYomChildren] "${b.day}" not found by the gray-box scan — ` +
+      `using its bookmark: p${b.startPage}–${endPage}.`
+    );
+    dayEntries.push({ title: b.day, startPage: b.startPage, endPage });
+    covered.add(dayKey(b.day));
+  });
+
+  // Page order; days sharing a page fall back to weekday order.
+  const weekday = d => DAY_NAMES_HE.indexOf(d);
+  dayEntries.sort((a, b) => a.startPage - b.startPage || weekday(a.title) - weekday(b.title));
 
   for (const entry of dayEntries) {
     const child = {
