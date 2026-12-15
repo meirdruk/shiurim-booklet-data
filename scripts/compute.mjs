@@ -31,7 +31,7 @@ const REMOTE_URL   = 'https://scrape-dm.meirdruk.workers.dev';
 const OUTPUT_PATH  = path.join(__dirname, '..', 'data.json');
 // Bump whenever the output shape or algorithm changes — the skip-check
 // below relies on it.
-const SCHEMA_VERSION = 4;
+const SCHEMA_VERSION = 5;
 
 // hayomYomPageMap holds Sets in memory; convert to sorted arrays.
 function hayomYomMapToJson(map) {
