@@ -31,16 +31,7 @@ const REMOTE_URL   = 'https://scrape-dm.meirdruk.workers.dev';
 const OUTPUT_PATH  = path.join(__dirname, '..', 'data.json');
 // Bump whenever the output shape or algorithm changes — the skip-check
 // below relies on it.
-const SCHEMA_VERSION = 5;
-
-// hayomYomPageMap holds Sets in memory; convert to sorted arrays.
-function hayomYomMapToJson(map) {
-  const out = {};
-  for (const [day, pages] of Object.entries(map)) {
-    out[day] = [...pages].sort((a, b) => a - b);
-  }
-  return out;
-}
+const SCHEMA_VERSION = 6;
 
 async function fetchCurrentPdf() {
   console.log(`Fetching PDF from ${REMOTE_URL} ...`);
@@ -102,7 +93,6 @@ async function main() {
     computedAt: new Date().toISOString(),
     totalPages: S.totalPages,
     sections: S.sections,
-    hayomYomPageMap: hayomYomMapToJson(S.hayomYomPageMap),
   };
 
   await fs.mkdir(path.dirname(OUTPUT_PATH), { recursive: true });
