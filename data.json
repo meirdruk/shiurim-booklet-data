@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 4,
+  "schemaVersion": 6,
   "pdfHash": "b41cc0ccad2c6f64c4ba860806031a8bc7cce7657a335732ffae24b76e7e47b7",
-  "computedAt": "2026-12-13T10:54:34.772Z",
+  "computedAt": "2026-12-20T02:55:46.478Z",
   "totalPages": 240,
   "sections": [
     {
@@ -412,7 +412,7 @@
       "id": 40,
       "title": "יום ראשון",
       "startPage": 93,
-      "endPage": 100,
+      "endPage": 101,
       "level": 1,
       "parentId": 39,
       "parentTitle": "רמב״ם - שלושה פרקים ליום",
@@ -423,7 +423,7 @@
       "id": 41,
       "title": "יום שני",
       "startPage": 101,
-      "endPage": 104,
+      "endPage": 105,
       "level": 1,
       "parentId": 39,
       "parentTitle": "רמב״ם - שלושה פרקים ליום",
@@ -434,7 +434,7 @@
       "id": 42,
       "title": "יום שלישי",
       "startPage": 105,
-      "endPage": 111,
+      "endPage": 112,
       "level": 1,
       "parentId": 39,
       "parentTitle": "רמב״ם - שלושה פרקים ליום",
@@ -445,7 +445,7 @@
       "id": 43,
       "title": "יום רביעי",
       "startPage": 112,
-      "endPage": 117,
+      "endPage": 118,
       "level": 1,
       "parentId": 39,
       "parentTitle": "רמב״ם - שלושה פרקים ליום",
@@ -456,7 +456,7 @@
       "id": 44,
       "title": "יום חמישי",
       "startPage": 118,
-      "endPage": 123,
+      "endPage": 124,
       "level": 1,
       "parentId": 39,
       "parentTitle": "רמב״ם - שלושה פרקים ליום",
@@ -467,7 +467,7 @@
       "id": 45,
       "title": "יום שישי",
       "startPage": 124,
-      "endPage": 130,
+      "endPage": 131,
       "level": 1,
       "parentId": 39,
       "parentTitle": "רמב״ם - שלושה פרקים ליום",
@@ -508,7 +508,7 @@
       "id": 48,
       "title": "יום ראשון",
       "startPage": 139,
-      "endPage": 140,
+      "endPage": 141,
       "level": 1,
       "parentId": 47,
       "parentTitle": "רמב״ם - פרק אחד ליום",
@@ -519,7 +519,7 @@
       "id": 49,
       "title": "יום שני",
       "startPage": 141,
-      "endPage": 142,
+      "endPage": 143,
       "level": 1,
       "parentId": 47,
       "parentTitle": "רמב״ם - פרק אחד ליום",
@@ -530,7 +530,7 @@
       "id": 50,
       "title": "יום שלישי",
       "startPage": 143,
-      "endPage": 145,
+      "endPage": 146,
       "level": 1,
       "parentId": 47,
       "parentTitle": "רמב״ם - פרק אחד ליום",
@@ -552,7 +552,7 @@
       "id": 52,
       "title": "יום חמישי",
       "startPage": 150,
-      "endPage": 153,
+      "endPage": 154,
       "level": 1,
       "parentId": 47,
       "parentTitle": "רמב״ם - פרק אחד ליום",
@@ -1167,28 +1167,5 @@
       "childIds": [],
       "collapsed": false
     }
-  ],
-  "hayomYomPageMap": {
-    "יום ראשון": [
-      86
-    ],
-    "יום שני": [
-      86
-    ],
-    "יום שלישי": [
-      87
-    ],
-    "יום רביעי": [
-      87
-    ],
-    "יום חמישי": [
-      87
-    ],
-    "יום שישי": [
-      87
-    ],
-    "שבת קודש": [
-      88
-    ]
-  }
+  ]
 }
